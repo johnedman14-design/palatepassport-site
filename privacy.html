@@ -19,43 +19,79 @@
 
   <main class="wrap page">
     <h1>Privacy &amp; credits</h1>
-    <p class="updated">Last updated 3 December 2026</p>
+    <p class="updated">Last updated 24 December 2026</p>
 
-    <!-- REMOVE THIS BOX once a lawyer has reviewed the page (lawyer brief, question 10). -->
+    <!-- REMOVE THIS BOX once a lawyer has reviewed the page (lawyer brief, questions 10 and 26 to 31). -->
     <div class="draft">Draft. This page describes what the app does today in plain words. It hasn't had a lawyer's review yet.</div>
 
     <p class="lede">The short version: your passport is yours. No ads, no selling your data, no tracking you across other apps. An account is optional.</p>
 
-    <h3>Without an account</h3>
-    <p>Everything you save stays on your iPhone. If you delete the app, it's gone, unless you made a backup code (see below).</p>
+    <h3>On your phone</h3>
+    <p>Everything you save, rate, pass on or put in a list is kept on your phone. Without an account, that is the only copy, unless you make a backup code (see below). If you delete the app without one, it's gone.</p>
 
     <h3>With an account</h3>
-    <p>If you create an account, your saves, your reactions to picks and your profile (name and birth year, plus anything else you choose to add) are stored on our servers, so they survive a new phone. Our servers are run by Supabase.</p>
-    <p>You can delete your account at any time in <b>Settings → Delete Account</b>. That permanently removes your account and everything in it from our servers.</p>
+    <p>An account is optional. If you create one, these are stored on our servers, so your passport carries over to a new phone:</p>
+    <ul>
+      <li>your email address, and your password, which is handled by our sign-in service and stored scrambled (hashed), never in plain text;</li>
+      <li>your profile: the name you gave, your age and anything you wrote about yourself;</li>
+      <li>your saves: each title, its kind, its picture link, whether you liked or favorited it, when you saved it, how you found it, your corrections to how it reads, and the question you answered with it if you saved it from “From your life”;</li>
+      <li>your lists;</li>
+      <li>what picks have learned from you: things you passed on, your Radar, your answers to threads, your “Start here” picks, and a dated history of these choices and your likes. Passes and Radar entries for music found through Spotify stay on your phone only.</li>
+    </ul>
+    <p>Our servers are run by Supabase.</p>
+
+    <h3>Deleting your account</h3>
+    <p>Signed in, go to <b>Settings → Delete Account</b>. That permanently removes your account and everything listed above from our servers, removes your backup and compare codes, and clears the passport from your phone. The shared, anonymous counts described below can't be separated out, because they never recorded who added to them, so they stay.</p>
+    <p>Without an account, there is nothing of yours on our servers except a backup or compare code you made. The app doesn't yet have a button to delete one of those on its own: email us the code and we'll delete it.</p>
 
     <h3>Backup codes</h3>
-    <p>A backup code saves a copy of your passport that can be restored with that code. Whoever has the code can restore the passport, so keep it private. You can delete a backup from Settings.</p>
+    <p>A backup code saves a copy of your passport on our servers, including your name and saves, so it can be restored with that code. Whoever has the code can restore the passport, so keep it private.</p>
+
+    <h3>Compare codes</h3>
+    <p>Nothing you save is public. If you give a friend a compare code, they can see where your saves overlap with theirs. The code shares your saved titles and the name on your profile, so only give it to people you trust.</p>
 
     <h3>Your birth year</h3>
-    <p>The app asks for your birth year so it can show you what came out when you were growing up (for example, “Your year at 16”) and keep picks age-appropriate.</p>
+    <p>The app asks for your birth year, which you can skip, so it can show you what came out when you were growing up (for example, “Your year at 16”) and keep picks age-appropriate. It stays on your phone unless you have an account, which keeps your age with your profile.</p>
 
     <h3>AI</h3>
-    <p>To write your taste reading, the reasons behind picks and the descriptions of titles, the app sends the titles you've saved, and how you rated them, through our server to Anthropic's Claude. It does not send your name or account details with them. Anthropic processes this under its commercial terms.</p>
+    <p>Some parts of the app are written by Anthropic's Claude, an AI model. The app sends what is needed, through our server, to Anthropic:</p>
+    <ul>
+      <li>to describe a title (its mood and themes): the title, its kind and its short catalogue line, such as the year and who made it;</li>
+      <li>to write your taste reading, and to answer “Ask about your taste”: your saved titles, who made them, whether you liked or favorited each, and how each one reads. For “Ask about your taste”, also the questions you type in that conversation;</li>
+      <li>to name a thread on your Taste Map, or find more like a title: the titles involved, who made them, their year and what they share.</li>
+    </ul>
+    <p>We don't send your name, email address or account to Anthropic with any of this. Music found through Spotify's catalogue, and YouTube channels saved in the past, are left out. Anthropic handles what it receives under its commercial terms. Descriptions of titles are kept on our servers and shared by everyone who saves the same title; they say nothing about who saved it.</p>
 
     <h3>Shared, anonymous counts</h3>
-    <p>When you save something, the app adds one to a count of how often that title is saved, and how often it's saved alongside a few other titles. These counts carry no account, device or user ID. They let picks reflect what people like you save, not just a global chart.</p>
+    <p>When you save something, the app adds one to a count of how often that title is saved, and how often it's saved alongside a few of your other saves. The counts store no account, device or user ID. They let picks reflect what people save here, not just a global chart. This is on unless you turn it off in <b>Settings → Help Improve Recommendations</b>.</p>
 
     <h3>Visit and crash counts</h3>
-    <p>To know whether people come back and to fix crashes, the app sends “this install opened the app today” with a random code made on your phone, plus crash reports. That code is never sent with your saves or your account. You can turn this off in <b>Settings → Share Visit and Crash Counts</b>.</p>
+    <p>To know whether people come back, and to fix crashes, the app sends:</p>
+    <ul>
+      <li>“this install opened the app today”, with a random code made on your phone and the app's version;</li>
+      <li>a few totals, such as how many threads were opened today, with no code attached;</li>
+      <li>crash reports: the error message and where in the app it happened, the app's version and whether the phone is an iPhone or Android, with no code attached. An error message can occasionally include a word or title the app was working on.</li>
+    </ul>
+    <p>The random code is never sent with your saves, your crash reports or your account. This is on unless you turn it off in <b>Settings → Share Visit and Crash Counts</b>. Deleting your account also deletes the code from your phone.</p>
+    <p>We don't yet have a fixed date after which visit and crash records are deleted.</p>
 
     <h3>Looking things up</h3>
-    <p>When you search or open a title, the app asks the services listed under Credits for details such as posters, cover art and where to watch. Those services see the search, not who you are.</p>
+    <p>When you search or open a title, the app asks the services listed under Credits for details such as posters, covers, descriptions and where to watch. They receive what you searched for or which title you opened, not your account. Like any website, they can see your phone's internet address when it connects.</p>
 
-    <h3>Spotify and YouTube</h3>
-    <p>If you choose to connect Spotify or YouTube, the app reads what you've played or liked there so you can add it to your passport. It never posts anything. You can disconnect at any time.</p>
+    <h3>App updates</h3>
+    <p>The app checks Expo's update service for small updates between versions. That check sends the app's version, the kind of phone and a random code the update system makes on your phone, which Expo uses to deliver updates.</p>
 
-    <h3>Sharing</h3>
-    <p>Nothing you save is public. If you give a friend a compare code, they can see where your saves overlap with theirs. The code shares your saved titles and the name on your profile, so only give it to people you trust. You can delete it in the app.</p>
+    <h3>What we don't do</h3>
+    <p>The app shows no ads, has no advertising or analytics companies' code in it, doesn't use Apple's advertising identifier, doesn't ask for your location, contacts or photos, and doesn't sell your data. It no longer connects to your Spotify or YouTube account.</p>
+
+    <h3>Taking your passport elsewhere</h3>
+    <p><b>Settings → Take Your Passport With You</b> makes a copy of your taste you can paste or send anywhere, such as another AI app. It goes only where you send it, and from then on that app's own privacy rules apply.</p>
+
+    <h3>Children</h3>
+    <p>Palate Passport isn't meant for children under 13. If you believe a child under 13 has given us information, email us and we'll delete it.</p>
+
+    <h3>Changes to this page</h3>
+    <p>When what the app does changes, this page changes with it, and the date at the top moves.</p>
 
     <h3>Questions</h3>
     <p>Email <a href="mailto:creator@palatepassport.ai">creator@palatepassport.ai</a>.</p>
@@ -63,12 +99,15 @@
     <h2 style="margin-top:56px">Credits</h2>
     <p>Palate Passport is built on data and services from:</p>
     <ul>
-      <li><b>TMDB</b> for film and TV details and posters. This product uses the TMDB API but is not endorsed or certified by TMDB.</li>
-      <li><b>Apple</b> (iTunes Search) for music and podcast details and artwork.</li>
+      <li><b>TMDB</b> for movie and TV details and posters, and, through TMDB, <b>JustWatch</b> for where to watch. This product uses the TMDB API but is not endorsed or certified by TMDB.</li>
+      <li><b>MusicBrainz</b> and <b>ListenBrainz</b> (MetaBrainz) for artists, albums and similar artists.</li>
+      <li><b>Spotify</b> for music search and pictures from its public catalogue.</li>
+      <li><b>Apple</b> (iTunes Search and the podcast charts) for podcast details and artwork.</li>
       <li><b>Open Library</b> for book details and covers.</li>
-      <li><b>Spotify</b> and <b>YouTube</b> for listening and watching history you choose to connect.</li>
+      <li><b>Wikipedia</b> and <b>Wikidata</b> for descriptions, spelling suggestions and facts that link titles together.</li>
       <li><b>Anthropic's Claude</b> for readings, reasons and descriptions.</li>
       <li><b>Supabase</b> for accounts and storage.</li>
+      <li><b>Expo</b> for app updates.</li>
     </ul>
     <p>The orb artwork on this site was made with help from Grok, xAI's AI image tool.</p>
   </main>
